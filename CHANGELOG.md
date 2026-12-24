@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 11:30 EST - add baby tracker app pages
+
+- Added privacy policy and support pages for the Baby Tracker iPhone app under babytracker/
+
 ## 2026-10-30 21:30 EDT - add baby tracker to tools
 
 - Added Baby Tracker as the first item in the Tools toggle, linking to the open source repo
