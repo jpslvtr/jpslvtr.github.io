@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 22:50 EST - rename baby tracker to burp log
+
+- Renamed the app in the Tools toggle and on its privacy and support pages
+- Moved its pages to burplog/ and added a home page; the old babytracker/ links redirect
+
 ## 2026-12-24 11:30 EST - add baby tracker app pages
 
 - Added privacy policy and support pages for the Baby Tracker iPhone app under babytracker/
