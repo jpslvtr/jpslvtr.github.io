@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25 22:33 EST - add honest screen pages
+
+- Added privacy policy and support pages for the Honest Screen iPhone app under honestscreen/
+
 ## 2026-12-24 22:50 EST - rename baby tracker to burp log
 
 - Renamed the app in the Tools toggle and on its privacy and support pages
