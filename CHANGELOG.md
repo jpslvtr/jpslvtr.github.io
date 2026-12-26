@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26 18:47 EST - keep honest screen pages light
+
+- The Honest Screen privacy policy and support pages stay in light mode on every device
+
 ## 2026-12-25 22:33 EST - add honest screen pages
 
 - Added privacy policy and support pages for the Honest Screen iPhone app under honestscreen/
