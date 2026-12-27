@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27 14:38 EST - use the full honest screen name
+
+- The Honest Screen privacy policy and support pages now show the full name, Honest Screen: Time Tracker
+
 ## 2026-12-27 14:18 EST - remove honest screen widget help
 
 - Removed the widget section from the Honest Screen support page, as the app no longer has widgets
