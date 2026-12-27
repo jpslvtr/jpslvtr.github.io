@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27 14:18 EST - remove honest screen widget help
+
+- Removed the widget section from the Honest Screen support page, as the app no longer has widgets
+
 ## 2026-12-26 19:13 EST - reword honest screen pages
 
 - Changed the Honest Screen contact email and put its help pages in plainer words
