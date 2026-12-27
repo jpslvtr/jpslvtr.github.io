@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26 19:13 EST - reword honest screen pages
+
+- Changed the Honest Screen contact email and put its help pages in plainer words
+
 ## 2026-12-26 18:47 EST - keep honest screen pages light
 
 - The Honest Screen privacy policy and support pages stay in light mode on every device
